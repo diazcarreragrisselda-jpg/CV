@@ -1,0 +1,14 @@
+# Archivos del sistema de Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Carpetas del usuario que no deben subirse
+AppData/
+node_modules/
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
+*.temp

@@ -1,0 +1,231 @@
+/* Reset ligero */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --accent: #2e86de;
+    --accent-dark: #1e5faf;
+    --bg: #f4f7fb;
+    --card: #ffffff;
+    --muted: #666;
+    --rounded: 12px;
+}
+
+body {
+    font-family: "Inter", system-ui, -apple-system, "Arial", sans-serif;
+    background: var(--bg);
+    color: #222;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* Contenedor principal */
+
+.container {
+    max-width: 1100px;
+    margin: 28px auto;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 28px;
+    padding: 22px;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    background: var(--card);
+    border-radius: var(--rounded);
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(30, 50, 80, 0.06);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.foto {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--accent);
+}
+
+.sidebar h1 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-top: 6px;
+    color: #111;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+
+/* bloques en sidebar */
+
+.contacto,
+.skills-brief {
+    width: 100%;
+    background: #f8fbff;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #e6f0ff;
+}
+
+.contacto h4,
+.skills-brief h4 {
+    margin-bottom: 8px;
+    color: var(--accent);
+}
+
+.contacto a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.skills-brief ul {
+    list-style: none;
+}
+
+.skills-brief li {
+    margin: 6px 0;
+    font-size: 0.95rem;
+}
+
+
+/* MAIN CONTENT */
+
+.main-content {
+    background: var(--card);
+    border-radius: var(--rounded);
+    padding: 22px;
+    box-shadow: 0 6px 20px rgba(30, 50, 80, 0.04);
+}
+
+.main-content section {
+    margin-bottom: 18px;
+}
+
+.main-content h2 {
+    color: #0f2b66;
+    margin-bottom: 10px;
+    display: inline-block;
+    font-size: 1.15rem;
+    border-left: 4px solid var(--accent);
+    padding-left: 10px;
+}
+
+.main-content p {
+    line-height: 1.6;
+    color: #333;
+}
+
+
+/* PROYECTOS */
+
+.project {
+    background: #f6fbff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #e8f3ff;
+}
+
+
+/* LISTAS */
+
+.main-content ul {
+    padding-left: 18px;
+    margin-top: 8px;
+}
+
+.main-content li {
+    margin-bottom: 8px;
+}
+
+
+/* CTA */
+
+.cta-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+    align-items: center;
+}
+
+.btn {
+    background: var(--accent);
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: var(--accent-dark);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--accent);
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 2px solid var(--accent);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-outline:hover {
+    background: rgba(46, 134, 222, 0.06);
+}
+
+
+/* FOOTER SIDEBAR */
+
+.sidebar-footer {
+    margin-top: auto;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+
+/* Responsive: pantallas pequeñas */
+
+@media (max-width: 880px) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 14px;
+    }
+    .sidebar {
+        flex-direction: row;
+        gap: 14px;
+        align-items: center;
+    }
+    .foto {
+        width: 84px;
+        height: 84px;
+        border-width: 3px;
+    }
+    .sidebar h1 {
+        font-size: 1.05rem;
+        text-align: left;
+    }
+    .main-content {
+        margin-top: 10px;
+    }
+}
